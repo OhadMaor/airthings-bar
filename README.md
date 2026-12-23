@@ -19,6 +19,12 @@ I built Airthings Bar because I spend much of my day working on my Mac. I wanted
 
 See [Airthings' Wave Plus Bluetooth documentation](https://www.airthings.com/resources/wave-plus-raspberry-pi) for details on sensor update frequency.
 
+## Download
+
+**[Download Airthings Bar for macOS](https://github.com/OhadMaor/airthings-bar/releases/latest)** (Apple Silicon and Intel).
+
+Open the DMG and drag Airthings Bar into Applications. Launch the app and grant Bluetooth and notification permissions. The app is ad-hoc signed, so macOS may require you to approve it under System Settings → Privacy & Security. [Apple’s guidance](https://support.apple.com/en-us/102445) explains how to open an app from an unidentified developer if you trust its source.
+
 ## Build and run
 
 Install Xcode or the Xcode Command Line Tools, then run from the repository root:
@@ -28,7 +34,7 @@ Install Xcode or the Xcode Command Line Tools, then run from the repository root
 open "build/Airthings Bar.app"
 ```
 
-Move the app to Applications if you want it available at login. Allow Bluetooth and notifications when prompted, and keep your Wave Plus within Bluetooth range. Click **Air** in the menu bar to view readings and the gear button to configure settings. The app automatically detects a nearby Wave Plus, or you can enter its serial number in Settings.
+Run `./package.sh` to create a versioned DMG. Move the app to Applications if you want it available at login. Allow Bluetooth and notifications when prompted, and keep your Wave Plus within Bluetooth range. Click **Air** in the menu bar to view readings and the gear button to configure settings. The app automatically detects a nearby Wave Plus, or you can enter its serial number in Settings.
 
 ## License
 
