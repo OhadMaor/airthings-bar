@@ -4,6 +4,15 @@
 
 I built Airthings Bar because I spend much of my day working on my Mac. I wanted to know when the air quality in my room changed without constantly opening the Airthings iOS app. With desktop alerts, I can act as soon as new readings show a problem.
 
+## Screenshots
+
+<p>
+  <img src="screenshots/dashboard.png" alt="Menu bar air quality dashboard" width="300" valign="top">
+  <img src="screenshots/settings.png" alt="Alert thresholds and delivery settings" width="370" valign="top">
+</p>
+
+*Development screenshots, edited to remove unrelated menu bar items and private device information.*
+
 ## Features
 
 - Live menu bar status and a dashboard for radon (24-hour and long-term), CO₂, VOC, humidity, temperature and air pressure.
